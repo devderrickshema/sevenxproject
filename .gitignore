@@ -1,0 +1,17 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+.env
+.env.*
+.DS_Store
+.vscode/
+.idea/
+dist/
+build/
+coverage/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+uploads/
+*.log
+.cache/
